@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header1.png" alt="MemeRise Logo" width="300">
+  <img src="header1.PNG" alt="MemeRise Logo" width="300">
 </p>
 
 <h1 align="center">MemeRise</h1>
